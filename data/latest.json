@@ -1,6 +1,12 @@
 {
-  "updated_at": "2026-12-04T16:15:56.072859",
+  "updated_at": "2026-12-07T20:56:23.651510",
   "institutional": [
+    {
+      "date": "20261207",
+      "foreign_amt": 0,
+      "trust_amt": -67.2,
+      "dealer_amt": -139.5
+    },
     {
       "date": "20261204",
       "foreign_amt": 0,
@@ -54,12 +60,6 @@
       "foreign_amt": 0,
       "trust_amt": 97.6,
       "dealer_amt": -1314.1
-    },
-    {
-      "date": "20261123",
-      "foreign_amt": 0,
-      "trust_amt": -41.5,
-      "dealer_amt": -479.5
     }
   ],
   "institutional_error": null,
@@ -68,54 +68,54 @@
   "taifex_error": "HTTP Error 403: Forbidden",
   "top10": [
     {
-      "code": "00991A",
-      "name": "主動復華未來50  ",
-      "net_lots": 85567
+      "code": "00712",
+      "name": "復華富時不動產  ",
+      "net_lots": 13703
     },
     {
-      "code": "00981A",
-      "name": "主動統一台股增長",
-      "net_lots": 75970
+      "code": "2303",
+      "name": "聯電            ",
+      "net_lots": 9272
     },
     {
-      "code": "2890",
-      "name": "永豐金          ",
-      "net_lots": 29918
+      "code": "2355",
+      "name": "敬鵬            ",
+      "net_lots": 8705
     },
     {
-      "code": "00403A",
-      "name": "主動統一升級50  ",
-      "net_lots": 19332
+      "code": "00988A",
+      "name": "主動統一全球創新",
+      "net_lots": 8394
     },
     {
-      "code": "00673R",
-      "name": "期元大S&P原油反1",
-      "net_lots": 13650
+      "code": "00686R",
+      "name": "群益臺灣加權反1 ",
+      "net_lots": 7760
     },
     {
-      "code": "009829",
-      "name": "大華韓國KOSPI50 ",
-      "net_lots": 10044
+      "code": "00990A",
+      "name": "主動元大AI新經濟",
+      "net_lots": 7606
     },
     {
       "code": "2412",
       "name": "中華電          ",
-      "net_lots": 9803
+      "net_lots": 4967
     },
     {
-      "code": "2892",
-      "name": "第一金          ",
-      "net_lots": 8384
+      "code": "0052",
+      "name": "富邦科技        ",
+      "net_lots": 4817
     },
     {
-      "code": "00416A",
-      "name": "主動台新臺灣中小",
-      "net_lots": 8000
+      "code": "00409A",
+      "name": "主動復華全球50  ",
+      "net_lots": 4738
     },
     {
-      "code": "3045",
-      "name": "台灣大          ",
-      "net_lots": 6779
+      "code": "2890",
+      "name": "永豐金          ",
+      "net_lots": 4259
     }
   ],
   "top10_error": null,
@@ -123,81 +123,81 @@
     {
       "code": "00406A",
       "name": "主動中信台灣收益",
-      "net_lots": -246760
-    },
-    {
-      "code": "00919",
-      "name": "群益台灣精選高息",
-      "net_lots": -143615
+      "net_lots": -675981
     },
     {
       "code": "00685L",
       "name": "群益臺灣加權正2 ",
-      "net_lots": -59654
+      "net_lots": -144782
+    },
+    {
+      "code": "00919",
+      "name": "群益台灣精選高息",
+      "net_lots": -126423
     },
     {
       "code": "009816",
       "name": "凱基台灣TOP50   ",
-      "net_lots": -39117
-    },
-    {
-      "code": "00918",
-      "name": "大華優利高填息30",
-      "net_lots": -33882
-    },
-    {
-      "code": "00929",
-      "name": "復華台灣科技優息",
-      "net_lots": -24951
+      "net_lots": -106257
     },
     {
       "code": "0050",
       "name": "元大台灣50      ",
-      "net_lots": -24627
+      "net_lots": -89858
+    },
+    {
+      "code": "00631L",
+      "name": "元大台灣50正2   ",
+      "net_lots": -88195
+    },
+    {
+      "code": "00918",
+      "name": "大華優利高填息30",
+      "net_lots": -41728
     },
     {
       "code": "00878",
       "name": "國泰永續高股息  ",
-      "net_lots": -22270
+      "net_lots": -39004
     },
     {
-      "code": "2409",
-      "name": "友達            ",
-      "net_lots": -21291
+      "code": "0056",
+      "name": "元大高股息      ",
+      "net_lots": -34855
     },
     {
-      "code": "3481",
-      "name": "群創            ",
-      "net_lots": -19671
+      "code": "00403A",
+      "name": "主動統一升級50  ",
+      "net_lots": -24147
     }
   ],
   "top10_sell_error": null,
   "vix": {
-    "close": 21.13,
-    "change": 2.67,
-    "change_pct": 14.46
+    "close": 23.36,
+    "change": 1.69,
+    "change_pct": 7.8
   },
   "vix_error": null,
   "us_indices": [
     {
       "label": "那斯達克",
-      "close": 24237.4,
-      "change_pct": -2.16
+      "close": 23808.83,
+      "change_pct": -1.56
     },
     {
       "label": "費半指數",
-      "close": 9370.09,
-      "change_pct": -6.32
+      "close": 8985.92,
+      "change_pct": -4.02
     },
     {
       "label": "S&P 500",
-      "close": 7320.29,
-      "change_pct": -1.16
+      "close": 7216.17,
+      "change_pct": -1.11
     },
     {
       "label": "道瓊",
-      "close": 51104.64,
-      "change_pct": -0.1
+      "close": 50387.5,
+      "change_pct": -0.74
     }
   ],
   "us_indices_error": null
