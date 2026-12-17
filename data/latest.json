@@ -1,6 +1,12 @@
 {
-  "updated_at": "2026-12-16T18:12:13.176151",
+  "updated_at": "2026-12-17T14:31:21.910443",
   "institutional": [
+    {
+      "date": "20261217",
+      "foreign_amt": 0,
+      "trust_amt": 195.1,
+      "dealer_amt": -39.3
+    },
     {
       "date": "20261216",
       "foreign_amt": 0,
@@ -54,12 +60,6 @@
       "foreign_amt": 0,
       "trust_amt": 74.1,
       "dealer_amt": -461.4
-    },
-    {
-      "date": "20261203",
-      "foreign_amt": 0,
-      "trust_amt": 92.3,
-      "dealer_amt": 416.1
     }
   ],
   "institutional_error": null,
@@ -68,136 +68,136 @@
   "taifex_error": "HTTP Error 403: Forbidden",
   "top10": [
     {
-      "code": "00632R",
-      "name": "元大台灣50反1   ",
-      "net_lots": 281135
+      "code": "00406A",
+      "name": "主動中信台灣收益",
+      "net_lots": 73346
     },
     {
-      "code": "2409",
-      "name": "友達            ",
-      "net_lots": 39061
+      "code": "00685L",
+      "name": "群益臺灣加權正2 ",
+      "net_lots": 64252
+    },
+    {
+      "code": "00631L",
+      "name": "元大台灣50正2   ",
+      "net_lots": 63257
+    },
+    {
+      "code": "00403A",
+      "name": "主動統一升級50  ",
+      "net_lots": 39258
+    },
+    {
+      "code": "009828",
+      "name": "中信台日韓PCB   ",
+      "net_lots": 28258
+    },
+    {
+      "code": "0050",
+      "name": "元大台灣50      ",
+      "net_lots": 20719
+    },
+    {
+      "code": "2344",
+      "name": "華邦電          ",
+      "net_lots": 15334
+    },
+    {
+      "code": "00405A",
+      "name": "主動富邦台灣龍耀",
+      "net_lots": 15221
+    },
+    {
+      "code": "2609",
+      "name": "陽明            ",
+      "net_lots": 9006
     },
     {
       "code": "00686R",
       "name": "群益臺灣加權反1 ",
-      "net_lots": 31199
-    },
-    {
-      "code": "00990A",
-      "name": "主動元大AI新經濟",
-      "net_lots": 29799
-    },
-    {
-      "code": "00664R",
-      "name": "國泰臺灣加權反1 ",
-      "net_lots": 22090
-    },
-    {
-      "code": "3481",
-      "name": "群創            ",
-      "net_lots": 21484
-    },
-    {
-      "code": "0052",
-      "name": "富邦科技        ",
-      "net_lots": 16881
-    },
-    {
-      "code": "2303",
-      "name": "聯電            ",
-      "net_lots": 15899
-    },
-    {
-      "code": "00671R",
-      "name": "富邦NASDAQ反1   ",
-      "net_lots": 15555
-    },
-    {
-      "code": "00676R",
-      "name": "富邦臺灣加權反1 ",
-      "net_lots": 14149
+      "net_lots": 8239
     }
   ],
   "top10_error": null,
   "top10_sell": [
     {
-      "code": "00406A",
-      "name": "主動中信台灣收益",
-      "net_lots": -553715
+      "code": "00918",
+      "name": "大華優利高填息30",
+      "net_lots": -64863
     },
     {
-      "code": "00685L",
-      "name": "群益臺灣加權正2 ",
-      "net_lots": -201140
+      "code": "2891",
+      "name": "中信金          ",
+      "net_lots": -39727
     },
     {
-      "code": "00631L",
-      "name": "元大台灣50正2   ",
-      "net_lots": -196677
-    },
-    {
-      "code": "00919",
-      "name": "群益台灣精選高息",
-      "net_lots": -74343
-    },
-    {
-      "code": "0050",
-      "name": "元大台灣50      ",
-      "net_lots": -63017
-    },
-    {
-      "code": "009816",
-      "name": "凱基台灣TOP50   ",
-      "net_lots": -61402
+      "code": "00712",
+      "name": "復華富時不動產  ",
+      "net_lots": -29797
     },
     {
       "code": "00981A",
       "name": "主動統一台股增長",
-      "net_lots": -56487
+      "net_lots": -22831
     },
     {
-      "code": "00918",
-      "name": "大華優利高填息30",
-      "net_lots": -38399
+      "code": "00991A",
+      "name": "主動復華未來50  ",
+      "net_lots": -18406
     },
     {
-      "code": "00929",
-      "name": "復華台灣科技優息",
-      "net_lots": -21466
+      "code": "00632R",
+      "name": "元大台灣50反1   ",
+      "net_lots": -16872
     },
     {
-      "code": "0056",
-      "name": "元大高股息      ",
-      "net_lots": -20695
+      "code": "3481",
+      "name": "群創            ",
+      "net_lots": -10775
+    },
+    {
+      "code": "00878",
+      "name": "國泰永續高股息  ",
+      "net_lots": -10650
+    },
+    {
+      "code": "2409",
+      "name": "友達            ",
+      "net_lots": -10385
+    },
+    {
+      "code": "2845",
+      "name": "遠東銀          ",
+      "net_lots": -10346
     }
   ],
   "top10_sell_error": null,
   "vix": {
-    "close": 24.03,
-    "change": -1.37,
-    "change_pct": -5.39
+    "close": 22.03,
+    "change": -1.74,
+    "change_pct": -7.32
   },
   "vix_error": null,
   "us_indices": [
     {
       "label": "那斯達克",
-      "close": 23298.12,
-      "change_pct": 0.83
+      "close": 23901.41,
+      "change_pct": 1.93
     },
     {
       "label": "費半指數",
-      "close": 9197.49,
-      "change_pct": 4.04
+      "close": 9811.36,
+      "change_pct": 4.71
     },
     {
       "label": "S&P 500",
-      "close": 6943.37,
-      "change_pct": 0.72
+      "close": 7071.9,
+      "change_pct": 1.4
     },
     {
       "label": "道瓊",
-      "close": 47881.77,
-      "change_pct": 0.35
+      "close": 48213.39,
+      "change_pct": 0.62
     }
   ],
   "us_indices_error": null
