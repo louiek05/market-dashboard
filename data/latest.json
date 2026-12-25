@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T14:59:41.278674",
+  "updated_at": "2026-12-25T14:59:53.238934",
   "institutional": [
     {
       "date": "20261224",
@@ -173,31 +173,31 @@
   ],
   "top10_sell_error": null,
   "vix": {
-    "close": 15.25,
-    "change": -0.43,
-    "change_pct": -2.74
+    "close": 14.82,
+    "change": -0.86,
+    "change_pct": -5.48
   },
   "vix_error": null,
   "us_indices": [
     {
       "label": "那斯達克",
-      "close": 25204.04,
-      "change_pct": 0.7
+      "close": 25187.15,
+      "change_pct": 0.63
     },
     {
       "label": "費半指數",
-      "close": 9871.88,
-      "change_pct": 0.41
+      "close": 9743.25,
+      "change_pct": -0.9
     },
     {
       "label": "S&P 500",
-      "close": 7420.75,
-      "change_pct": 0.57
+      "close": 7430.93,
+      "change_pct": 0.71
     },
     {
       "label": "道瓊",
-      "close": 50374.31,
-      "change_pct": 0.53
+      "close": 50539.15,
+      "change_pct": 0.86
     }
   ],
   "us_indices_error": null
